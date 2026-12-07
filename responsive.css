@@ -1,0 +1,308 @@
+/* Mobile */
+@media (max-width: 767px) {
+
+    body{
+        overflow-x: hidden;
+    }
+
+    
+    .nav-links,
+    .nav-connect {
+        display: none;
+    }
+
+
+
+  
+   
+    #home{
+        width: 100vw;
+        height: 100vh;
+        background-color: red;
+    }
+
+    .home-content {
+          
+        flex-direction: column;
+         margin-top: 20px;
+       
+    }
+
+    .left-home, .right-home{
+        width: 100%;  
+    } 
+
+   
+    .left-home h2{
+        font-size: 2.5rem;
+    }
+    .left-home h4{
+        font-size: 1.3rem;
+    }
+    .left-home p{
+        width: 100%;
+        font-size: 1rem;
+    }
+   
+    .home-img{
+        width: 100%;
+        margin-top: 10px;
+    }
+    .flot{
+        width: 43%;
+        margin-left: 40%;
+        margin-top: 20px;
+            transform: rotate(-20deg);
+         
+
+         
+    }
+    .ft{
+        font-size: 1.5rem;
+    } 
+    
+    .fta{
+        font-size: 0.8rem;
+       
+        
+    }
+/* home section enh here */
+
+/* ?about section */
+#about{
+    background-color: green;
+    height: fit-content;
+
+
+}
+
+.about-content{
+    margin-top: 0px;
+}
+
+.about-container{
+    flex-direction: column;
+    /* gap: 10; */
+}
+.left-about, .right-about{
+    width: 100%;
+}
+
+.about-head{
+    font-size: 3.5rem;
+}
+.p{
+    width: 100%;
+    font-size: 1rem;
+
+}
+.about-bottom h1{
+    font-size: 1.4rem;
+    
+}
+.about-box h2{
+    font-size: 1.2rem;
+}
+
+.about-box h4{
+    font-size: 1rem;
+}
+
+.b1,
+.b2,
+.b3{
+    padding-bottom: 12px;
+}
+
+/* ?about section end here */
+
+
+/* skill section stat herw */
+
+#skills{
+    background-color: yellow;
+    height: fit-content;
+
+}
+.skills-content{
+    margin-top: 0px;
+}
+.skills-container{
+    flex-direction: column;
+    gap: 40px;
+}
+.left-skills, .right-skills{
+    width: 100%;
+   
+}
+.skills-head{
+    font-size: 3.5rem;
+
+}
+
+.skills-heading{
+    font-size: 3.5rem;
+    
+}
+
+.skills-p{
+    width: 100%;
+    font-size: 1rem ;
+}
+
+.name{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 8px 12px;
+    
+}
+.name h2{
+    margin: 0;
+    font-size: 1rem;
+}
+
+/* skills section end here */
+
+/* project section start here */
+
+#project{
+    height: fit-content;
+    padding-bottom: 1px;
+   
+
+}
+.project-content{
+    margin-top: 0px;
+   
+}
+
+.project-head {
+    font-size: 3.3rem;
+
+}
+.project-heading{
+    font-size: 2.8rem;
+}
+.project-p{
+    
+    width: 100%;
+}
+
+.project-section{
+    flex-direction: column;
+   
+}
+.left-project, .right-project{
+    width: 100%;
+   
+    
+}
+
+
+
+
+.p-type{
+    margin: 0;
+    font-size: 1rem;
+
+}
+.p-name{
+    font-size:1.5rem;
+}
+.p-info{
+    width: 100%;
+    font-size: 0.9rem;
+  
+}
+
+#contact{
+    height: fit-content;
+    padding-bottom: 10px;
+    
+
+}
+
+.contact-content{
+    margin-top: 0px;
+    
+
+}
+.tag{
+    font-size: 3.4rem;
+    letter-spacing: -1px;
+    line-height: 45px;
+    margin-top: 10px;
+}
+.tag-line{
+    font-size: 3.2rem;
+    letter-spacing: -1px;
+  
+}
+
+.tag-p{
+    width: 100%;
+    font-size: 0.9rem;
+}
+
+
+.fa-brands {
+    font-size: 1.3rem;
+}
+.bottom-footer {
+    display: inline-block;
+   
+    text-align: center;
+    align-content: center;
+
+    width: 100%;
+
+    
+}
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1024px) {}
+
+/* Laptop */
+@media (min-width: 1025px) and (max-width: 1440px) {}
+
+/* Large Desktop */
+@media (min-width: 1441px) {}
