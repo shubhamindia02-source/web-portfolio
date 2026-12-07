@@ -26,11 +26,13 @@
         integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
     <!-- INTERNAL STYLE SHEET -->
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
 </head>
 
 
 
 <body>
+    <div id="progress-bar"></div>
     <header>
         <nav>
             <div class="logo">
@@ -58,6 +60,7 @@
 
     </header>
 
+
     <!-- main section content -->
 
     <main>
@@ -68,7 +71,8 @@
 
                 <div class="left-home animate__animated animate__slideInUp">
                     <h2>Hi, I'm Shubham</h2>
-                    <h4>UI/UX Designer & Developer</h4>
+                    <h4 id="u">UI/UX Designer</h4>
+                    <h4 id="d">Developer</h4>
                     <p> A design-minded frontend developer turning curious ideas into human digital experiences.</p>
                 </div>
 
@@ -661,6 +665,14 @@
 
     });
 
+    $("")
+
+
+
+
+
+
+
 
 
 </script>
@@ -676,6 +688,8 @@
 
     const images = document.querySelectorAll(".image")
     const slideNum = document.querySelector(".slide-num");
+
+
 
 
 
@@ -741,6 +755,29 @@
 
 </script>
 
+<script>
 
+    let ui = document.getElementById("u");
+ let  dev = document.getElementById("d");
+
+
+
+ dev.style.display = "none";
+
+setInterval(() => {
+
+    ui.style.display = "none";
+    dev.style.display = "block";
+
+    setTimeout(() => {
+       
+        ui.style.display = "block";
+         dev.style.display = "none";
+    }, 1000);
+
+}, 2000);
+
+
+</script>
 
 </html>
