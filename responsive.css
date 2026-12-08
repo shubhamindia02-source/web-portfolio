@@ -16,9 +16,9 @@
   
    
     #home{
-        width: 100vw;
-        height: 100vh;
-        background-color: red;
+        width: 100%;
+        min-height: 100vh;
+        height: auto;
     }
 
     .home-content {
@@ -70,8 +70,7 @@
 
 /* ?about section */
 #about{
-    background-color: green;
-    height: fit-content;
+    height: auto;
 
 
 }
@@ -120,8 +119,7 @@
 /* skill section stat herw */
 
 #skills{
-    background-color: yellow;
-    height: fit-content;
+    height: auto;
 
 }
 .skills-content{
@@ -217,6 +215,7 @@
 }
 
 #contact{
+  
     height: fit-content;
     padding-bottom: 10px;
     
@@ -260,10 +259,11 @@
     
 }
 
-
-
-
-
+    .animate__slideInLeft,
+    .animate__slideInRight {
+        animation: none;
+        transform: none;
+    }
 
 }
 
