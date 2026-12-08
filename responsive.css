@@ -6,9 +6,17 @@
     }
 
 
-    .nav-links,
+    .main-links,
     .nav-connect {
         display: none;
+    }
+
+    .slide-menu, .ham-icon{
+        display: block;
+    }
+
+    .logo a{
+        font-size:1.1rem;
     }
 
 
@@ -132,7 +140,7 @@
 
     #skills {
         height: fit-content;
-     
+
 
     }
 
@@ -177,6 +185,11 @@
     .name h2 {
         margin: 0;
         font-size: 1rem;
+    }
+
+    .skill-tool h4{
+        font-size: 1rem;
+        
     }
 
     /* skills section end here */
@@ -300,14 +313,28 @@
 /* Tablet */
 @media (min-width: 768px) and (max-width: 1024px) {
     body {
-  
+
         overflow-x: hidden;
     }
 
-    .nav-links,
+     .main-links,
     .nav-connect {
         display: none;
     }
+
+    .slide-menu, .ham-icon{
+        display: block;
+    }
+
+    .logo a{
+        font-size:1.1rem;
+    }
+  
+
+
+
+
+
 
     #home {
 
@@ -315,9 +342,9 @@
 
     }
 
-  
 
-   
+
+
     .left-home h2 {
         font-size: 2.5rem;
     }
@@ -343,26 +370,30 @@
     /* about section */
 
     #about {
-       
+
         height: fit-content;
     }
 
     .about-content {
         margin-top: 0px;
     }
-     .about-head {
+
+    .about-head {
         font-size: 3.9rem;
     }
-     .p {
+
+    .p {
         width: 90%;
         font-size: 1.1rem;
 
     }
-     .about-bottom h1 {
+
+    .about-bottom h1 {
         font-size: 1.4rem;
         margin-top: 30px;
 
     }
+
     .about-box h2 {
         font-size: 1.4rem;
     }
@@ -373,23 +404,25 @@
 
     /* skills */
 
-       #skills {
-    
-        height: 80vh;}
-       
+    #skills {
+
+        height: 80vh;
+    }
+
 
     .skills-content {
         margin-top: 0px;
     }
 
-    .left-skills{
+    .left-skills {
         width: 40%;
     }
-    .right-skills{
+
+    .right-skills {
         width: 55%;
     }
 
-     .skills-head {
+    .skills-head {
         font-size: 3.9rem;
         line-height: 27px;
 
@@ -404,25 +437,27 @@
         width: 90%;
         font-size: 1.1rem;
     }
+
     .name h2 {
         /* margin: 0; */
         font-size: 1rem;
     }
 
-     /* project section start here */
+    /* project section start here */
 
-     #project {
+    #project {
         height: fit-content;
         /* padding-bottom: 1px; */
 
 
     }
-    
+
     .project-content {
         margin-top: 0px;
 
     }
-        .project-head {
+
+    .project-head {
         font-size: 3.5rem;
 
     }
@@ -435,13 +470,14 @@
 
         width: 100%;
     }
-    .project-section{
-      
-    align-items: center;
+
+    .project-section {
+
+        align-items: center;
     }
 
-    
-     .p-type {
+
+    .p-type {
         margin: 0;
         font-size: 1.1rem;
 
@@ -459,7 +495,7 @@
     }
 
 
-    
+
     #contact {
 
         height: fit-content;
@@ -467,16 +503,18 @@
 
 
     }
-        .contact-content {
+
+    .contact-content {
         margin-top: 0px;
 
 
     }
-        .tag {
+
+    .tag {
         font-size: 3.4rem;
         letter-spacing: -1px;
         line-height: 45px;
-   
+
     }
 
     .tag-line {
@@ -484,12 +522,13 @@
         letter-spacing: -1px;
 
     }
-     .tag-p {
+
+    .tag-p {
         width: 100%;
         font-size: 0.9rem;
     }
 
- .animate__slideInLeft,
+    .animate__slideInLeft,
     .animate__slideInRight {
         animation: none;
         transform: none;
@@ -502,25 +541,22 @@
     body {
         overflow-x: hidden;
     }
-    header{
-  
+
+    header {
+
         width: 100vw;
+        
     }
-    
 
-    
 
- #project, #contact{
-        display: none;
-    }
 
 
 
 
     #home {
         height: 90vh;
-        background-color: red;
-  
+       
+
     }
 
     .home-content {
@@ -559,17 +595,17 @@
 
 
 
-   
- 
-   
+
+
+
 
     #about {
-        background-color: green;
+     
         height: fit-content;
     }
 
     .about-container {
-  margin-top: 0px;
+        margin-top: 0px;
         ;
     }
 
@@ -595,17 +631,17 @@
         margin-top: 50px;
     }
 
-
+/* skill secton  */
 
     #skills {
-        min-height: 70vh;
+        min-height: 90vh;
+    
+    }
+    .skills-content{
+        margin-top: 0;
     }
 
-    .skills-container {
-        gap: 5%;
-        margin-top: clamp(32px, 4vw, 56px);
-    }
-
+ 
     .left-skills {
         width: 40%;
     }
@@ -616,35 +652,37 @@
 
     .skills-head,
     .skills-heading {
-        font-size: clamp(3rem, 4.2vw, 4.5rem);
+       font-size: 4rem;
+    }
+
+    .skills-p{
+        width: 90%;
     }
 
     .skills-head {
         line-height: 0.8;
     }
 
-    .name {
-        flex-wrap: wrap;
-        justify-content: flex-start;
-        gap: 6px clamp(8px, 1vw, 14px);
+    .name h2{
+       font-size: 0.9rem;
+     
     }
 
-    .name h2 {
-        margin: 8px 0;
-        font-size: clamp(0.72rem, 0.9vw, 1rem);
-    }
-
+    
     .skill-tool h4 {
-        font-size: clamp(1rem, 1.2vw, 1.3rem);
+        font-size: 1.2rem;
     }
 
+
+
+   
     .project-container {
-        margin-top: clamp(36px, 4vw, 56px);
+        margin-top: 0;
     }
 
     .project-head,
     .project-heading {
-        font-size: clamp(3rem, 4.2vw, 4.5rem);
+        font-size: 4rem;
     }
 
     .project-head {
@@ -655,10 +693,6 @@
         line-height: 1;
     }
 
-    .project-section {
-        align-items: center;
-        gap: 4%;
-    }
 
     .left-project,
     .right-project {
@@ -670,13 +704,13 @@
     }
 
     .p-name {
-        font-size: clamp(1.65rem, 2.7vw, 2.7rem);
+        font-size: 2.3rem;
         line-height: 1.05;
     }
 
     .p-info {
         width: 100%;
-        font-size: clamp(0.9rem, 1vw, 1rem);
+        font-size: 1rem;
     }
 
     .visit {
@@ -684,24 +718,20 @@
         padding: 8px 10px;
     }
 
+    /* contact */
+
     .tag,
     .tag-line {
-        font-size: clamp(3.2rem, 5vw, 6rem);
+        font-size: 5rem;
         letter-spacing: -0.04em;
         line-height: 1.05;
     }
 
     .tag-p {
-        width: min(48%, 520px);
+        width:60%;
     }
 
-    .bottom-footer {
-        gap: 16px 32px;
-        flex-wrap: wrap;
-    }
-
+    
 
 }
 
-/* Large Desktop */
-@media (min-width: 1441px) {}

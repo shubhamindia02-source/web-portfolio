@@ -14,7 +14,7 @@
         href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Manrope:wght@200..800&family=Outfit:wght@100..900&display=swap"
         rel="stylesheet">
 
-    <!-- ANIMATION CDN LINK -->\
+    <!-- ANIMATION CDN LINK -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
     <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" /> -->
 
@@ -43,8 +43,10 @@
                     <span>Arya</span>
                 </a>
             </div>
+
+         
             <div>
-                <ul class="nav-links">
+                <ul class="nav-links main-links">
                     <li><a class="links" href="#home">Home</a></li>
                     <li><a class="links" href="#about">About</a></li>
                     <li><a class="links" href="#skills">Skills</a></li>
@@ -52,11 +54,34 @@
                     <li><a class="links" href="#contact">Contact</a></li>
                 </ul>
             </div>
+
             <div>
-                <a class="nav-connect links" href="mailto:shubhamindia02@gmail.com">Connect via Email<i
+                <a class="nav-connect links " href="mailto:shubhamindia02@gmail.com">Connect via Email<i
                         class="fa-solid fa-arrow-up-long"></i>
                 </a>
             </div>
+
+
+                <div class="slide-menu">
+                <ul class="nav-links slide-links">
+                    <li><a class="links" href="#home">Home</a></li>
+                    <li><a class="links" href="#about">About</a></li>
+                    <li><a class="links" href="#skills">Skills</a></li>
+                    <li><a class="links" href="#project">Projects</a></li>
+                    <li><a class="links" href="#contact">Contact</a></li>
+                     <a class="links links" href="mailto:shubhamindia02@gmail.com">Connect via Email<i
+                        class="fa-solid fa-arrow-up-long"></i>
+                </a>
+                </ul>
+            </div>
+
+            
+               <div class="ham-icon"><i class="fa-solid fa-bars"></i></div>
+               <div class="ham-icon cross"><i class="fa-solid fa-xmark"></i></i></div>
+              
+
+        </nav>
+
 
     </header>
 
@@ -777,6 +802,50 @@ setInterval(() => {
 
 }, 2000);
 
+
+</script>
+
+
+<script>
+    $(document).ready(function(){
+
+
+        $(".slide-menu").hide()
+        $(".fa-xmark").hide()
+
+
+        $(".fa-bars").click(function(){
+
+            $(".slide-menu").toggle(500)
+              $(".fa-xmark").show()
+              $(".fa-bars").hide()
+             
+            
+
+
+        })
+
+         $(".fa-xmark").click(function(){
+
+            $(".slide-menu").hide(500)
+              $(".fa-xmark").hide()
+              $(".fa-bars").show()
+
+         })
+
+         $(".links").click(function(){
+
+              $(".slide-menu").hide(500)
+                $(".fa-xmark").hide()
+                  $(".fa-bars").show()
+
+
+         })
+
+
+
+
+    })
 
 </script>
 
